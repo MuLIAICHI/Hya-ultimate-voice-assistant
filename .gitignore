@@ -1,0 +1,20 @@
+
+.env
+.env.local
+.venv
+.pytest_cache
+__pycache__
+
+# Google OAuth credentials - DO NOT COMMIT
+credentials.json
+token.json
+
+# Persistent memory storage
+memory.json
+
+# Log files
+*.log
+
+# IDE
+.vscode/
+.idea/
